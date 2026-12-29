@@ -1,6 +1,14 @@
 # ForceTools
 
-\<p align="center">   \<strong>Windows yönetimi artık tek bir yerde.\</strong>   \<br />   Sistem izleme, dosya yönetimi, işlem denetimi ve bakım araçları.   \<br />\<br />   \<a href="[https://apps.microsoft.com/store/detail/9PHWRLJ3P4VG?cid=DevShareMCLPCS](https://apps.microsoft.com/store/detail/9PHWRLJ3P4VG?cid=DevShareMCLPCS)">     \<strong>Microsoft Store'dan İndir\</strong>   \</a> \</p>
+\<p align="center">
+&#x20; \<strong>Windows yönetimi artık tek bir yerde.\</strong>
+&#x20; \<br />
+&#x20; Sistem izleme, dosya yönetimi, işlem denetimi ve bakım araçları.
+&#x20; \<br />\<br />
+&#x20; \<a href="[https://apps.microsoft.com/store/detail/9PHWRLJ3P4VG?cid=DevShareMCLPCS](https://apps.microsoft.com/store/detail/9PHWRLJ3P4VG?cid=DevShareMCLPCS)">
+&#x20;   \<strong>Microsoft Store'dan İndir\</strong>
+&#x20; \</a>
+\</p>
 
 ---
 
